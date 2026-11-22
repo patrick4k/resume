@@ -27,17 +27,22 @@
 #work(
   company: "ASUS Robotics & AI Center",
   location: "Taipei City, Taiwan",
-  title: "Systems Engineer",
+  title: "Software Lead, Autonomy Platform",
   dates: dates-helper(start-date: "Jul 2025", end-date: "Present"),
 )
-- Architected a distributed, asynchronous messaging framework using Rust and C++ for dynamic autonomous systems.
+- Lead and deployed autonomous robot platform including planning, simulation, execution and data collection.
+- Designed peer-to-peer middleware with strongly typed pub/sub and RPCs with QoS and compile time schema-verification.
+- Implemented extensible mission execution engine with hardware abstraction, mission cancellation and recovery.
+  // TODO: Find a better place for skills or be consistent with other work experiences
+  \ #emph("Skills: Rust (async, Tokio), C++, Zenoh/DDS, Docker, arm64")
 
 #work(
   title: "Computer Vision Engineer",
   dates: dates-helper(start-date: "Feb 2025", end-date: "Jul 2025"),
   append_prev: true,
 )
-- Researched, designed and implemented an efficient VIO system for real-time localization and control.
+- Researched, designed and implemented state of the art VIO system for real-time localization and control.
+- Developed an asynchronous execution framework using and C++, utilized by VIO, GNC and other teams.
 
 #work(
   company: "NASA funded Swarm Unmanned Aerial Vehicle using Emergence (SUAVE), EPPL",
@@ -46,14 +51,12 @@
   dates: dates-helper(start-date: "Jan 2024", end-date: "Dec 2024"),
 )
 - Utilized \$86K budget to design and implement a GPS-denied UAV swarm for exploration and mapping.
-- Research computer vision techniques including Visual-SLAM, HSV masking, and Collaborative SLAM.
-- Computed local odometry with V-SLAM to enable GPS-denied flight using ROS2 and MAVLink in C++.
+- Computed local odometry with VSLAM to enable GPS-denied flight using ROS2 and MAVLink in C++.
 - Independently designed a robust drone controller interface in C++ with an emphasis on safety and portability.
-- Implemented and tuned 4 PID controllers for a constrained ``follow me'' UAV position control.
-- Developing a dual quaternion swarm controller that emulates dynamics and kinematics of a virtual structure to navigate a swarm of drones from one pose to another.
+- Implemented and tuned PID controllers for a constrained "follow me" UAV position control.
 
 #work(
-  company: "Guave Compiler",
+  company: "Guava Compiler",
   location: "",
   title: "Independent Project",
   dates: dates-helper(start-date: "Jun 2020", end-date: "May 2023"),
