@@ -45,6 +45,15 @@
 - Developed an asynchronous execution framework using and C++, utilized by VIO, GNC and other teams.
 
 #work(
+  company: "Eternal Night: 3D Action Game",
+  title: "Independent Project",
+  dates: dates-helper(start-date: "Sept 2025", end-date: "Present"),
+)
+- Building custom server-authoritative netcode with derived delta encoding, and client reconciliation.
+- Developed modular and extensible components for game logic, HFSM, animation and AI.
+- Established robust pipeline, for rigging, animating, and baking complext 3D animations.
+
+#work(
   company: "NASA funded Swarm Unmanned Aerial Vehicle using Emergence (SUAVE), EPPL",
   location: "Daytona, FL",
   title: "Software Lead",
@@ -57,7 +66,6 @@
 
 #work(
   company: "Guava Compiler",
-  location: "",
   title: "Independent Project",
   dates: dates-helper(start-date: "Jun 2020", end-date: "May 2023"),
 )
@@ -74,7 +82,6 @@
 )
 - Designed and developed complex radar workflows in C++ including 3D antenna gain pattern graphics, and real-time SAR radar image computation and overlay.
 - Researched and interfaced with propagation models including GPU accelerated shooting and bouncing rays.
-- Utilized COM and ATL in C++ and C\# for interoperability between different programs and API generation.
 - Implemented gRPC to create a thread safe server client interface into STK, enabling a scenario dependent controller to be executed in parallel to a real-time simulation.
 
 #work(
@@ -83,9 +90,8 @@
   append_prev: true,
 )
 - Conducted thorough vulnerability analysis of the 10-dimensional MODTRAN-derived model in Python.
-- Developed regression test in Perl flagging interpolation inaccuracies within the MODTRAN-derived model.
 - Evaluated EOIR Sensor API feature to identify release critical bugs or unexpected behaviors.
-- Developed regression test in Perl ensuring functionality is retained for future releases across all edge cases.
+- Developed regression test in Perl to flag inaccuracies within the MODTRAN-derived model, or regressions in EOIR.
 
 == Publications
 
