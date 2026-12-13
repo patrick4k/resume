@@ -49,9 +49,10 @@
   title: "Independent Project",
   dates: dates-helper(start-date: "Sept 2025", end-date: "Present"),
 )
-- Building custom server-authoritative netcode with derived delta encoding, and client reconciliation.
-- Developed modular and extensible components for game logic, HFSM, animation and AI.
-- Established robust pipeline, for rigging, animating, and baking complext 3D animations.
+- Building custom netcode with client-side prediction and server reconciliation.
+- Designed a procedural macro suite for deriving delta compression logic for snapshot packets.
+- Developed modular and extensible components for game logic, HFSM, animation and complex AI behavior.
+- Established robust pipeline, for rigging, animating, and baking advanced 3D animations using blender.
 
 #work(
   company: "NASA funded Swarm Unmanned Aerial Vehicle using Emergence (SUAVE), EPPL",
@@ -72,7 +73,6 @@
 - Developing a statically typed language in C++ intended to generate safe and modular code.
 - Designed a dynamic grammar focusing on readability while promoting modern design patterns and practices.
 - Implementing macros in native Guava syntax to modify the intermediate representation (IR) on compile time.
-- Exposing Guava compiler plugin points for custom runtime targets such as LLVM IR, transpiled GPGPU code, or interpretation, while maintaining interoperability between targets.
 
 #work(
   company: "Ansys Government Initiatives",
