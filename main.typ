@@ -45,7 +45,7 @@
 - Developed an asynchronous execution framework using and C++, utilized by VIO, GNC and other teams.
 
 #work(
-  company: "Eternal Night: 3D Action Game",
+  company: "Eternal Night: Multiplayer 3D Action Game",
   title: "Independent Project",
   dates: dates-helper(start-date: "Sept 2025", end-date: "Present"),
 )
