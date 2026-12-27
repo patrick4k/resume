@@ -51,7 +51,8 @@
   append_prev: true,
 )
 - Developed semi-direct VIO with sparse photometric patch alignment and depth filtering for GPS-denied localization.
-- Built async C++ execution framework for real-time pipelines; adopted by VIO, GNC, and perception teams.
+- Built CI/CD evaluation pipeline for VIO, scoring trajectory error (ATE/RPE) against ground truth to catch regressions.
+- Designed async C++ execution framework for real-time pipelines; adopted by VIO, GNC, and perception teams.
 
 #work(
   company: "Eternal Night: Multiplayer 3D Action Game",
