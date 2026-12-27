@@ -59,10 +59,9 @@
   title: "Independent Project",
   dates: dates-helper(start-date: "Sept 2025", end-date: "Present"),
 )
-- Building custom netcode with client-side prediction and server reconciliation.
-- Designed a procedural macro suite for deriving delta compression logic for snapshot packets.
-- Developed modular and extensible components for game logic, HFSM, animation and complex AI behavior.
-- Established robust pipeline, for rigging, animating, and baking advanced 3D animations using blender.
+- Building authoritative-server netcode in Rust with client-side prediction and server reconciliation.
+- Wrote procedural macros deriving delta-compressed snapshot serialization from Rust types.
+- Developed game-agnostic libraries for HFSM, AI behavior, and animation, reusable across future projects.
 
 #work(
   company: "NASA funded Swarm Unmanned Aerial Vehicle using Emergence (SUAVE), EPPL",
