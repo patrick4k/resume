@@ -69,10 +69,10 @@
   title: "Software Lead",
   dates: dates-helper(start-date: "Jan 2024", end-date: "Dec 2024"),
 )
-- Utilized \$86K budget to design and implement a GPS-denied UAV swarm for exploration and mapping.
-- Computed local odometry with VSLAM to enable GPS-denied flight using ROS2 and MAVLink in C++.
-- Independently designed a robust drone controller interface in C++ with an emphasis on safety and portability.
-- Implemented and tuned PID controllers for a constrained "follow me" UAV position control.
+- Led software for \$86K NASA-funded GPS-denied UAV swarm performing autonomous exploration and mapping.
+- Integrated RTAB-Map VSLAM with RealSense and PX4 over MAVLink for GPS-denied flight using ROS2 and C++.
+- Developed decentralized leader-follower swarming: vision-based neighbor detection driving tuned PID position control.
+- Designed deterministic C++ PX4 offboard control interface with failsafe triggering; validated in Gazebo SITL.
 
 #work(
   company: "Guava Compiler",
