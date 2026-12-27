@@ -24,25 +24,34 @@
 
 == Experience
 
+// own product roadmap, interface with buisness development teams ??
+// - swarm, autonomy, distributed systems, embedded,
+// unversioned distrubuted peer-to-peer
+// motion planning, control loops, GNC, sensor fusion state estimation
+// payload, and sensor integratrion over embedded interfaces
+// localization, VIO, RTK, NTRIP
+// devops?
 #work(
   company: "ASUS Robotics & AI Center",
   location: "Taipei City, Taiwan",
   title: "Software Lead, Autonomy Platform",
   dates: dates-helper(start-date: "Jul 2025", end-date: "Present"),
 )
-- Lead and deployed autonomous robot platform including planning, simulation, execution and data collection.
-- Designed peer-to-peer middleware with strongly typed pub/sub and RPCs with QoS and compile time schema-verification.
-- Implemented extensible mission execution engine with hardware abstraction, mission cancellation and recovery.
+- Led UAV autonomy platform; owned roadmap and coordinated engineers across GNC, hardware, and test teams.
+- Architected Rust autonomy stack integrating motion planning, GNC, state estimation, sensors, and mission software.
+- Built distributed P2P middleware on Zenoh: typed pub/sub, RPC, QoS, and versionless schemas via SHA handshake.
+- Designed mission execution engine with hardware abstraction, cancellation, and recovery; runs in SITL and flight.
+- Deployed to Raspberry Pi and Qualcomm arm64 SoCs; integrated sensors over UART/I2C; ran bi-weekly flight tests.
   // TODO: Find a better place for skills or be consistent with other work experiences
-  \ #emph("Skills: Rust (async, Tokio), C++, Zenoh/DDS, Docker, arm64")
+  \ #emph("Skills: Rust (Tokio), C++, Zenoh, DDS, Docker, Linux, arm64")
 
 #work(
   title: "Computer Vision Engineer",
   dates: dates-helper(start-date: "Feb 2025", end-date: "Jul 2025"),
   append_prev: true,
 )
-- Researched, designed and implemented state of the art VIO system for real-time localization and control.
-- Developed an asynchronous execution framework using and C++, utilized by VIO, GNC and other teams.
+- Developed semi-direct VIO with sparse photometric patch alignment and depth filtering for GPS-denied localization.
+- Built async C++ execution framework for real-time pipelines; adopted by VIO, GNC, and perception teams.
 
 #work(
   company: "Eternal Night: Multiplayer 3D Action Game",
