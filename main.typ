@@ -89,7 +89,7 @@
   title: "STK Communications & Radar Developer",
   dates: dates-helper(start-date: "May 2023", end-date: "Aug 2024"),
 )
-- Designed and developed complex radar workflows in C++ including 3D antenna gain pattern graphics, and real-time SAR radar image computation and overlay.
+- Developed radar visualization in C++ for 3D antenna gain patterns, and real-time SAR radar image overlay.
 - Researched and interfaced with propagation models including GPU accelerated shooting and bouncing rays.
 - Implemented gRPC to create a thread safe server client interface into STK, enabling a scenario dependent controller to be executed in parallel to a real-time simulation.
 
